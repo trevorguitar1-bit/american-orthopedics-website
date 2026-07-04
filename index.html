@@ -144,7 +144,7 @@ nav.links a:hover::after{width:100%}
 
 /* ---------- Doctors ---------- */
 .doctors{background:var(--sky-2)}
-.doc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:56px}
+.doc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:30px;margin:56px auto 0;max-width:820px}
 .doc-card{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);transition:transform .3s,box-shadow .3s}
 .doc-card:hover{transform:translateY(-7px);box-shadow:var(--shadow-md)}
 .doc-photo{aspect-ratio:1/.92;background:linear-gradient(150deg,var(--navy) 0%,var(--navy-2) 60%,#1a4a7a 100%);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
@@ -305,18 +305,6 @@ footer{background:var(--navy);color:#93a9c0;padding:72px 0 0;font-size:.92rem}
   </div>
 </section>
 
-<!-- Stats -->
-<div class="stats">
-  <div class="container">
-    <div class="stats-inner">
-      <div class="stat"><div class="num" data-count="20">0</div><div class="lbl">Years of Combined Excellence</div></div>
-      <div class="stat"><div class="num" data-count="5000" data-suffix="+">0</div><div class="lbl">Procedures Performed</div></div>
-      <div class="stat"><div class="num" data-count="98" data-suffix="%">0</div><div class="lbl">Patient Satisfaction</div></div>
-      <div class="stat"><div class="num" data-count="3">0</div><div class="lbl">Board-Certified Physicians</div></div>
-    </div>
-  </div>
-</div>
-
 <!-- About -->
 <section class="about" id="about">
   <div class="container about-grid">
@@ -434,15 +422,6 @@ footer{background:var(--navy);color:#93a9c0;padding:72px 0 0;font-size:.92rem}
     </div>
     <div class="doc-grid">
       <div class="doc-card reveal">
-        <div class="doc-photo"><div class="doc-initials">OH</div></div>
-        <div class="doc-body">
-          <h3>Oscar Hernandez, M.D.</h3>
-          <div class="role">Orthopedic Surgery · Spine</div>
-          <p>Dr. Hernandez specializes in surgical and non-surgical treatment of spinal disorders, with particular expertise in minimally invasive discectomy and complex spine care. Known for his measured, conservative-first philosophy and clear communication with patients.</p>
-          <div class="doc-tags"><span>Spine Surgery</span><span>Discectomy</span><span>Minimally Invasive</span></div>
-        </div>
-      </div>
-      <div class="doc-card reveal">
         <div class="doc-photo"><div class="doc-initials">EK</div></div>
         <div class="doc-body">
           <h3>Evin Koleni, M.D.</h3>
@@ -546,7 +525,6 @@ footer{background:var(--navy);color:#93a9c0;padding:72px 0 0;font-size:.92rem}
           <div class="fgroup"><label for="dr">Preferred Physician</label>
             <select id="dr">
               <option>No preference</option>
-              <option>Dr. Oscar Hernandez</option>
               <option>Dr. Evin Koleni</option>
               <option>Dr. Amit Mehta</option>
             </select>
@@ -639,18 +617,6 @@ nl.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nl.classList.
 // Scroll reveal
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-
-// Animated counters
-const cio=new IntersectionObserver(es=>es.forEach(e=>{
-  if(!e.isIntersecting)return;
-  const el=e.target,target=+el.dataset.count,suffix=el.dataset.suffix||'',dur=1400,t0=performance.now();
-  const tick=t=>{const p=Math.min((t-t0)/dur,1),v=Math.round(target*(1-Math.pow(1-p,3)));
-    el.innerHTML=v.toLocaleString()+(suffix?'<span>'+suffix+'</span>':'');
-    if(p<1)requestAnimationFrame(tick)};
-  requestAnimationFrame(tick);cio.unobserve(el);
-}),{threshold:.5});
-document.querySelectorAll('.stat .num').forEach(el=>cio.observe(el));
 </script>
 </body>
 </html>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              

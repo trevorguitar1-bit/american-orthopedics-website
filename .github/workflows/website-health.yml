@@ -1,0 +1,59 @@
+name: Website health diagnostics
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/website-health.yml'
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify DNS, TLS and public HTTP
+        shell: bash
+        run: |
+          set +e
+          apex=americanorthopedicssc.com
+          www=www.americanorthopedicssc.com
+          echo '--- DNS records ---'
+          for ns in ns03.domaincontrol.com ns04.domaincontrol.com 8.8.8.8 1.1.1.1; do
+            echo "Nameserver: $ns"
+            dig +time=3 +tries=1 @"$ns" "$apex" A +noall +answer
+            dig +time=3 +tries=1 @"$ns" "$apex" AAAA +noall +answer
+            dig +time=3 +tries=1 @"$ns" "$www" CNAME +noall +answer
+            dig +time=3 +tries=1 @"$ns" "$www" A +noall +answer
+            dig +time=3 +tries=1 @"$ns" "$apex" CAA +noall +answer
+          done
+          echo '--- HTTPS certificate diagnostics ---'
+          for host in "$apex" "$www"; do
+            echo "Host: $host"
+            timeout 15 openssl s_client -connect "$host:443" -servername "$host" -verify_hostname "$host" -verify_return_error </dev/null > /tmp/tls.txt 2>&1
+            echo "TLS verification exit: $?"
+            grep -E 'Verify return code|Verification error|Protocol|Cipher|subject=|issuer=|notBefore|notAfter' /tmp/tls.txt || true
+            openssl x509 -in /tmp/tls.txt -noout -subject -issuer -dates -ext subjectAltName 2>/dev/null || true
+          done
+          echo '--- Public website status ---'
+          failed=0
+          for url in "https://$www/" "https://$apex/" "https://$www/des-plaines/" "https://$www/cicero/" "https://$www/assets/site.css" "https://$www/robots.txt" "https://$www/sitemap.xml"; do
+            echo "URL: $url"
+            curl --fail --show-error --silent --location --max-redirs 5 --connect-timeout 8 --max-time 20 --output /tmp/site-response --write-out 'HTTP %{http_code}; final=%{url_effective}; protocol=%{http_version}; SSL verify=%{ssl_verify_result}; bytes=%{size_download}\n' "$url"
+            rc=$?
+            if [ "$rc" -ne 0 ]; then
+              echo "curl exit=$rc"; failed=1
+            elif [[ "$url" == */des-plaines/ ]]; then
+              grep -qi 'Des Plaines office' /tmp/site-response || { echo "Location content missing"; failed=1; }
+            elif [[ "$url" == */cicero/ ]]; then
+              grep -qi 'Cicero office' /tmp/site-response || { echo "Location content missing"; failed=1; }
+            elif [[ "$url" == */ ]]; then
+              grep -qi 'American Orthopedics' /tmp/site-response || { echo "Practice content missing"; failed=1; }
+            fi
+          done
+          echo '--- Protocol comparison ---'
+          for protocol in http1.1 http2; do
+            echo "$protocol"
+            curl --"$protocol" --show-error --silent --location --max-redirs 5 --connect-timeout 8 --max-time 20 --output /dev/null --write-out 'HTTP %{http_code}; protocol=%{http_version}; SSL verify=%{ssl_verify_result}\n' "https://$www/" || true
+          done
+          exit "$failed"

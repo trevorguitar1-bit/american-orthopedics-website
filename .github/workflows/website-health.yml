@@ -7,11 +7,18 @@ on:
       - '.github/workflows/website-health.yml'
 permissions:
   contents: read
+  pages: read
 jobs:
   probe:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Inspect Pages configuration and certificate provisioning
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/pages" --jq '{status,cname,html_url,source,build_type,protected_domain_state,pending_domain_unverified_at,https_enforced,https_certificate}' || true
       - name: Verify DNS, TLS and public HTTP
         shell: bash
         run: |

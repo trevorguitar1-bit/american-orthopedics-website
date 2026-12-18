@@ -3,260 +3,30 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>American Orthopedics S.C. | Advanced Spine & Orthopedic Care</title>
-<meta name="description" content="American Orthopedics S.C. provides expert orthopedic surgery, minimally invasive spine procedures, facet injections, and radiofrequency ablation. Board-certified physicians dedicated to restoring your mobility.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
-<style>
-:root{
-  --navy:#0b2545;
-  --navy-2:#13315c;
-  --blue:#1668b0;
-  --blue-light:#3d8fd1;
-  --sky:#eaf3fa;
-  --sky-2:#f5f9fc;
-  --gold:#c22033;
-  --ink:#1c2733;
-  --gray:#5b6b7b;
-  --line:#dde7ef;
-  --white:#ffffff;
-  --radius:14px;
-  --shadow-sm:0 2px 8px rgba(11,37,69,.06);
-  --shadow-md:0 8px 30px rgba(11,37,69,.10);
-  --shadow-lg:0 20px 50px rgba(11,37,69,.16);
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:'Libre Franklin',system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.65;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
-a{color:inherit;text-decoration:none}
-.container{max-width:1180px;margin:0 auto;padding:0 24px}
-.serif{font-family:'Lora',Georgia,serif}
-section{padding:96px 0}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:16px}
-.eyebrow::before{content:"";width:34px;height:2px;background:var(--gold)}
-h2.section-title{font-family:'Lora',Georgia,serif;font-size:clamp(1.9rem,3.4vw,2.7rem);font-weight:600;color:var(--navy);line-height:1.2;margin-bottom:18px;letter-spacing:-.01em}
-.section-sub{max-width:640px;color:var(--gray);font-size:1.06rem}
-
-/* ---------- Top bar ---------- */
-.topbar{background:var(--navy);color:#c8d6e5;font-size:.82rem;padding:8px 0}
-.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-.topbar a{color:#fff;font-weight:600}
-.topbar .tb-left{display:flex;gap:22px;flex-wrap:wrap}
-.topbar svg{width:13px;height:13px;vertical-align:-2px;margin-right:6px;fill:var(--gold)}
-
-/* ---------- Nav ---------- */
-header.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;height:78px}
-.brand{display:flex;align-items:center;gap:13px}
-.wordmark{display:flex;flex-direction:column;line-height:1;text-align:center}
-.wm-top{font-family:'Playfair Display',Georgia,serif;font-weight:800;font-size:1.6rem;color:var(--gold);letter-spacing:.08em}
-.wm-bottom{font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:.86rem;color:var(--navy);letter-spacing:.16em;margin-top:3px}
-.wm-tag{font-size:.6rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--blue);margin-top:5px}
-nav.links{display:flex;gap:34px;align-items:center}
-nav.links a{font-size:.93rem;font-weight:600;color:var(--ink);position:relative;padding:6px 0;transition:color .2s}
-nav.links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--gold);transition:width .25s}
-nav.links a:hover{color:var(--blue)}
-nav.links a:hover::after{width:100%}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 30px;border-radius:999px;font-weight:700;font-size:.95rem;letter-spacing:.01em;transition:all .25s;border:2px solid transparent;cursor:pointer}
-.btn-primary{background:var(--blue);color:#fff;box-shadow:0 6px 18px rgba(22,104,176,.35)}
-.btn-primary:hover{background:var(--navy-2);transform:translateY(-2px);box-shadow:0 10px 24px rgba(11,37,69,.3)}
-.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
-.btn-ghost:hover{background:rgba(255,255,255,.12)}
-.btn-outline{border-color:var(--blue);color:var(--blue)}
-.btn-outline:hover{background:var(--blue);color:#fff}
-.nav-cta{padding:11px 24px;font-size:.88rem}
-.hamburger{display:none;background:none;border:0;cursor:pointer;padding:8px}
-.hamburger span{display:block;width:24px;height:2.5px;background:var(--navy);margin:5px 0;border-radius:2px;transition:.3s}
-
-/* ---------- Hero ---------- */
-.hero{position:relative;background:linear-gradient(115deg,var(--navy) 0%,var(--navy-2) 55%,#1a4a7a 100%);color:#fff;padding:110px 0 130px;overflow:hidden}
-.hero::before{content:"";position:absolute;right:-180px;top:-180px;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(61,143,209,.28),transparent 65%)}
-.hero::after{content:"";position:absolute;left:-140px;bottom:-220px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(194,32,51,.14),transparent 65%)}
-.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
-.hero h1{font-family:'Lora',Georgia,serif;font-size:clamp(2.4rem,4.6vw,3.6rem);font-weight:600;line-height:1.14;letter-spacing:-.015em;margin-bottom:24px}
-.hero h1 em{font-style:italic;color:var(--gold)}
-.hero p.lead{font-size:1.12rem;color:#c9d8e8;max-width:540px;margin-bottom:38px;font-weight:300}
-.hero-badge{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);padding:8px 18px;border-radius:999px;font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:28px;color:#dce8f4}
-.hero-badge svg{width:15px;height:15px;fill:var(--gold)}
-.hero-actions{display:flex;gap:16px;flex-wrap:wrap}
-.hero-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:20px;padding:36px 34px;backdrop-filter:blur(8px)}
-.hero-card h3{font-family:'Lora',serif;font-size:1.15rem;font-weight:600;margin-bottom:22px;color:#fff}
-.hero-card ul{list-style:none}
-.hero-card li{display:flex;gap:14px;align-items:flex-start;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:.95rem;color:#d7e3ef}
-.hero-card li:last-child{border-bottom:0}
-.hero-card li svg{width:20px;height:20px;flex:none;fill:var(--gold);margin-top:2px}
-.hero-card li strong{color:#fff;font-weight:600}
-
-/* ---------- Stats strip ---------- */
-.stats{background:var(--white);padding:0;position:relative;z-index:5}
-.stats-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:-58px;box-shadow:var(--shadow-md)}
-.stat{background:#fff;padding:34px 20px;text-align:center}
-.stat .num{font-family:'Lora',serif;font-size:2.2rem;font-weight:600;color:var(--navy)}
-.stat .num span{color:var(--gold)}
-.stat .lbl{font-size:.82rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gray);margin-top:4px}
-
-/* ---------- About ---------- */
-.about{background:var(--white)}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
-.about-visual{position:relative}
-.about-visual .frame{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);aspect-ratio:4/4.6;background:linear-gradient(160deg,var(--sky) 0%,#d3e5f3 100%);display:flex;align-items:center;justify-content:center}
-.about-visual .frame svg{width:62%;height:auto;opacity:.92}
-.about-chip{position:absolute;bottom:-24px;right:-18px;background:var(--navy);color:#fff;border-radius:16px;padding:22px 26px;box-shadow:var(--shadow-lg);max-width:250px}
-.about-chip .serif{font-size:1.05rem;font-weight:600;line-height:1.4}
-.about-chip small{display:block;margin-top:6px;color:#9db4cc;font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;font-weight:600}
-.about p{color:var(--gray);margin-bottom:18px;font-size:1.03rem}
-.about-points{margin:28px 0 34px;display:grid;gap:16px}
-.about-point{display:flex;gap:16px;align-items:flex-start}
-.about-point .ic{width:44px;height:44px;flex:none;border-radius:12px;background:var(--sky);display:flex;align-items:center;justify-content:center}
-.about-point .ic svg{width:22px;height:22px;fill:var(--blue)}
-.about-point h4{font-size:1rem;font-weight:700;color:var(--navy);margin-bottom:2px}
-.about-point p{font-size:.93rem;margin:0}
-
-/* ---------- Services ---------- */
-.services{background:var(--sky-2)}
-.services-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:52px}
-.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-.svc-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:38px 32px;position:relative;transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column}
-.svc-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-md)}
-.svc-card::before{content:"";position:absolute;top:0;left:32px;right:32px;height:3px;border-radius:0 0 4px 4px;background:linear-gradient(90deg,var(--blue),var(--blue-light));opacity:0;transition:opacity .3s}
-.svc-card:hover::before{opacity:1}
-.svc-icon{width:58px;height:58px;border-radius:15px;background:linear-gradient(140deg,var(--sky),#dcecf8);display:flex;align-items:center;justify-content:center;margin-bottom:24px}
-.svc-icon svg{width:29px;height:29px;fill:var(--blue)}
-.svc-card h3{font-family:'Lora',serif;font-size:1.28rem;font-weight:600;color:var(--navy);margin-bottom:12px}
-.svc-card p{color:var(--gray);font-size:.95rem;flex:1}
-.svc-card .tag{display:inline-block;margin-top:20px;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
-.svc-card .tag svg{width:13px;height:13px;fill:var(--blue);vertical-align:-1px;margin-left:5px;transition:transform .25s}
-.svc-card:hover .tag svg{transform:translateX(4px)}
-.svc-wide{grid-column:1/-1;background:linear-gradient(115deg,var(--navy),var(--navy-2));color:#fff;border:0;display:grid;grid-template-columns:1fr auto;align-items:center;gap:36px;padding:44px 46px}
-.svc-wide h3{color:#fff;font-size:1.45rem}
-.svc-wide p{color:#bfd0e1;max-width:640px}
-.svc-wide:hover{transform:none;box-shadow:var(--shadow-lg)}
-.svc-wide::before{display:none}
-
-/* ---------- Conditions ---------- */
-.conditions{background:#fff}
-.cond-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px}
-.cond{background:var(--sky-2);border:1px solid var(--line);border-radius:12px;padding:20px 22px;display:flex;align-items:center;gap:13px;font-weight:600;font-size:.93rem;color:var(--navy);transition:all .25s}
-.cond:hover{background:var(--sky);border-color:#c4dcef;transform:translateY(-3px)}
-.cond svg{width:18px;height:18px;flex:none;fill:var(--gold)}
-
-/* ---------- Doctors ---------- */
-.doctors{background:var(--sky-2)}
-.doc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:30px;margin:56px auto 0;max-width:820px}
-.doc-card{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);transition:transform .3s,box-shadow .3s}
-.doc-card:hover{transform:translateY(-7px);box-shadow:var(--shadow-md)}
-.doc-photo{aspect-ratio:1/.92;background:linear-gradient(150deg,var(--navy) 0%,var(--navy-2) 60%,#1a4a7a 100%);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
-.doc-photo::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 20%,rgba(61,143,209,.35),transparent 60%)}
-.doc-initials{font-family:'Lora',serif;font-size:3.4rem;font-weight:600;color:rgba(255,255,255,.92);z-index:2;width:130px;height:130px;border-radius:50%;border:2px solid rgba(194,32,51,.65);display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.06);letter-spacing:.02em}
-.doc-body{padding:30px 30px 34px}
-.doc-body h3{font-family:'Lora',serif;font-size:1.3rem;font-weight:600;color:var(--navy)}
-.doc-body .role{color:var(--blue);font-size:.85rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin:6px 0 16px}
-.doc-body p{color:var(--gray);font-size:.93rem;margin-bottom:20px}
-.doc-tags{display:flex;flex-wrap:wrap;gap:8px}
-.doc-tags span{font-size:.76rem;font-weight:600;color:var(--navy-2);background:var(--sky);border-radius:999px;padding:5px 13px}
-
-/* ---------- Journey ---------- */
-.journey{background:#fff}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:56px;counter-reset:step}
-.step{position:relative;padding:34px 26px 30px;border:1px solid var(--line);border-radius:var(--radius);background:var(--sky-2)}
-.step::before{counter-increment:step;content:"0" counter(step);font-family:'Lora',serif;font-size:2.6rem;font-weight:600;color:transparent;-webkit-text-stroke:1.5px var(--blue-light);display:block;margin-bottom:14px;opacity:.85}
-.step h4{font-size:1.05rem;font-weight:700;color:var(--navy);margin-bottom:8px}
-.step p{font-size:.9rem;color:var(--gray)}
-
-/* ---------- Testimonials ---------- */
-.testimonials{background:linear-gradient(115deg,var(--navy),var(--navy-2));color:#fff}
-.testimonials .eyebrow{color:var(--gold)}
-.testimonials h2.section-title{color:#fff}
-.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:52px}
-.quote{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:34px 30px;display:flex;flex-direction:column}
-.quote .stars{color:#e0a52a;letter-spacing:3px;font-size:.95rem;margin-bottom:18px}
-.quote p{font-family:'Lora',serif;font-style:italic;font-size:1rem;color:#dbe6f1;flex:1;line-height:1.7}
-.quote .who{margin-top:22px;font-size:.85rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#9db4cc}
-
-/* ---------- Contact ---------- */
-.contact{background:var(--sky-2)}
-.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;margin-top:52px;align-items:start}
-.info-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:38px;box-shadow:var(--shadow-sm)}
-.info-row{display:flex;gap:18px;padding:18px 0;border-bottom:1px solid var(--line);align-items:flex-start}
-.info-row:first-child{padding-top:0}
-.info-row:last-child{border-bottom:0;padding-bottom:0}
-.info-row .ic{width:46px;height:46px;flex:none;border-radius:12px;background:var(--sky);display:flex;align-items:center;justify-content:center}
-.info-row .ic svg{width:22px;height:22px;fill:var(--blue)}
-.info-row h4{font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gray);margin-bottom:3px}
-.info-row p{font-weight:600;color:var(--navy);font-size:1rem}
-.info-row p small{display:block;font-weight:400;color:var(--gray);font-size:.86rem}
-form.appt{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:40px;box-shadow:var(--shadow-sm)}
-form.appt h3{font-family:'Lora',serif;font-size:1.4rem;color:var(--navy);font-weight:600;margin-bottom:6px}
-form.appt .fh{color:var(--gray);font-size:.92rem;margin-bottom:26px}
-.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.fgroup{margin-bottom:16px}
-.fgroup label{display:block;font-size:.8rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--navy-2);margin-bottom:7px}
-.fgroup input,.fgroup select,.fgroup textarea{width:100%;padding:13px 16px;border:1.5px solid var(--line);border-radius:10px;font-family:inherit;font-size:.95rem;color:var(--ink);background:var(--sky-2);transition:border-color .2s,background .2s;outline:none}
-.fgroup input:focus,.fgroup select:focus,.fgroup textarea:focus{border-color:var(--blue);background:#fff}
-.fgroup textarea{resize:vertical;min-height:110px}
-form.appt .btn{width:100%;margin-top:6px}
-.form-note{font-size:.78rem;color:var(--gray);margin-top:14px;text-align:center}
-
-/* ---------- CTA band ---------- */
-.cta-band{background:linear-gradient(100deg,var(--blue),var(--blue-light));padding:64px 0;color:#fff}
-.cta-band .container{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
-.cta-band h2{font-family:'Lora',serif;font-size:clamp(1.5rem,2.6vw,2.1rem);font-weight:600;line-height:1.25}
-.cta-band p{color:#dcecf8;margin-top:6px}
-.cta-band .btn{background:#fff;color:var(--navy);flex:none}
-.cta-band .btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(11,37,69,.3)}
-
-/* ---------- Footer ---------- */
-footer{background:var(--navy);color:#93a9c0;padding:72px 0 0;font-size:.92rem}
-.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:48px;padding-bottom:56px}
-.foot-grid h4{color:#fff;font-size:.85rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:20px}
-.foot-grid ul{list-style:none}
-.foot-grid li{margin-bottom:11px}
-.foot-grid a:hover{color:#fff}
-.foot-brand p{margin-top:16px;max-width:300px;font-size:.9rem;line-height:1.7}
-.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding:22px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.8rem}
-.foot-bottom a{color:#b9c9da}
-.foot-bottom a:hover{color:#fff}
-
-/* ---------- Reveal animation ---------- */
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
-
-/* ---------- Responsive ---------- */
-@media(max-width:980px){
-  .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
-  .svc-grid{grid-template-columns:1fr 1fr}
-  .doc-grid,.quote-grid{grid-template-columns:1fr}
-  .steps,.cond-grid{grid-template-columns:1fr 1fr}
-  .stats-inner{grid-template-columns:1fr 1fr}
-  .foot-grid{grid-template-columns:1fr 1fr}
-  .svc-wide{grid-template-columns:1fr}
-  .about-chip{right:8px}
-  nav.links{position:fixed;inset:78px 0 auto 0;background:#fff;flex-direction:column;gap:0;padding:10px 0 22px;border-bottom:1px solid var(--line);box-shadow:var(--shadow-md);display:none}
-  nav.links.open{display:flex}
-  nav.links a{padding:14px 24px;width:100%;text-align:center}
-  .hamburger{display:block}
-  .nav-cta{display:none}
-}
-@media(max-width:600px){
-  section{padding:68px 0}
-  .svc-grid,.steps,.cond-grid,.frow,.stats-inner{grid-template-columns:1fr}
-  .hero{padding:80px 0 110px}
-  .topbar .tb-left span:nth-child(2){display:none}
-}
-</style>
+<title>American Orthopedics S.C. | Orthopedic & Spine Care in Des Plaines & Cicero</title>
+<meta name="description" content="American Orthopedics S.C. offers orthopedic and spine evaluations, surgical consultations and interventional care in Des Plaines and Cicero, Illinois. Call (773) 599-6800.">
+<link rel="canonical" href="https://www.americanorthopedicssc.com/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0b2545">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="American Orthopedics S.C.">
+<meta property="og:title" content="American Orthopedics S.C. | Orthopedic & Spine Care in Des Plaines & Cicero">
+<meta property="og:description" content="American Orthopedics S.C. offers orthopedic and spine evaluations, surgical consultations and interventional care in Des Plaines and Cicero, Illinois. Call (773) 599-6800.">
+<meta property="og:url" content="https://www.americanorthopedicssc.com/">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MedicalOrganization","@id":"https://www.americanorthopedicssc.com/#practice","name":"American Orthopedics S.C.","url":"https://www.americanorthopedicssc.com/","telephone":"+1-773-599-6800","location":[{"@id":"https://www.americanorthopedicssc.com/des-plaines/#clinic"},{"@id":"https://www.americanorthopedicssc.com/cicero/#clinic"}]},{"@type":"MedicalClinic","@id":"https://www.americanorthopedicssc.com/des-plaines/#clinic","name":"American Orthopedics S.C. — Des Plaines","url":"https://www.americanorthopedicssc.com/des-plaines/","telephone":"+1-773-599-6800","address":{"@type":"PostalAddress","streetAddress":"2700 S River Road, Suite 206","addressLocality":"Des Plaines","addressRegion":"IL","postalCode":"60018","addressCountry":"US"},"medicalSpecialty":"https://schema.org/Orthopedic","parentOrganization":{"@id":"https://www.americanorthopedicssc.com/#practice"}},{"@type":"MedicalClinic","@id":"https://www.americanorthopedicssc.com/cicero/#clinic","name":"American Orthopedics S.C. — Cicero","url":"https://www.americanorthopedicssc.com/cicero/","telephone":"+1-773-599-6800","address":{"@type":"PostalAddress","streetAddress":"5636 W Cermak Road","addressLocality":"Cicero","addressRegion":"IL","postalCode":"60804","addressCountry":"US"},"medicalSpecialty":"https://schema.org/Orthopedic","parentOrganization":{"@id":"https://www.americanorthopedicssc.com/#practice"}}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <!-- Top bar -->
 <div class="topbar">
   <div class="container">
     <div class="tb-left">
-      <span><svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>2700 S River Rd, Suite 206, Des Plaines, IL 60018</span>
-      <span><svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>5636 W Cermak Rd, Cicero, IL 60804</span>
+      <span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>2700 S River Rd, Suite 206, Des Plaines, IL 60018</span>
+      <span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>5636 W Cermak Rd, Cicero, IL 60804</span>
     </div>
-    <div><a href="#contact">Request an Appointment →</a></div>
+    <div><a href="tel:+17735996800">Appointments: (773) 599-6800</a></div>
   </div>
 </div>
 
@@ -269,37 +39,39 @@ footer{background:var(--navy);color:#93a9c0;padding:72px 0 0;font-size:.92rem}
         <span class="wm-bottom">ORTHOPEDICS S.C.</span>
       </span>
     </a>
-    <nav class="links" id="navLinks">
+    <nav class="links" id="navLinks" aria-label="Main navigation">
       <a href="#about">About</a>
       <a href="#services">Services</a>
       <a href="#doctors">Our Physicians</a>
       <a href="#journey">Patient Care</a>
+      <a href="#locations">Locations</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a href="#contact" class="btn btn-primary nav-cta">Request Appointment</a>
-    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <a href="#contact" class="btn btn-primary nav-cta">Schedule Appointment</a>
+    <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
   </div>
 </header>
 
+<main id="main">
 <!-- Hero -->
-<section class="hero" id="top" style="padding-top:110px">
+<section class="hero" id="top">
   <div class="container hero-grid">
     <div>
-      <div class="hero-badge"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 5.3 5.6.6-4.2 3.9 1.2 5.6L12 14.8 7 17.4l1.2-5.6L4 7.9l5.6-.6L12 2z"/></svg>Board-Certified Orthopedic Specialists</div>
-      <h1>Expert Care to Get You <em>Moving Again</em></h1>
-      <p class="lead">At American Orthopedics S.C., our fellowship-trained physicians combine advanced surgical techniques with compassionate, patient-first care — from minimally invasive spine surgery to precise, image-guided pain interventions.</p>
+      <p style="font-weight:600;color:#dce8f4;margin-bottom:14px">ORTHOPEDIC &amp; SPINE CARE · CHICAGO AREA</p>
+      <h1>Orthopedic &amp; spine care, <em>close to home.</em></h1>
+      <p class="lead">American Orthopedics S.C. provides individualized evaluation and treatment options for spine, joint and musculoskeletal conditions at our Des Plaines and Cicero offices.</p>
       <div class="hero-actions">
-        <a href="#contact" class="btn btn-primary">Request an Appointment</a>
-        <a href="#services" class="btn btn-ghost">Explore Our Services</a>
+        <a href="tel:+17735996800" class="btn btn-primary">Call (773) 599-6800</a>
+        <a href="#locations" class="btn btn-ghost">Find an office</a>
       </div>
     </div>
     <div class="hero-card">
-      <h3>Why Patients Choose Us</h3>
+      <h3>Care focused on your needs</h3>
       <ul>
-        <li><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg><span><strong>Minimally invasive techniques</strong> for faster recovery and less downtime</span></li>
-        <li><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg><span><strong>Comprehensive spine care</strong> — surgical and non-surgical under one roof</span></li>
-        <li><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg><span><strong>Image-guided precision</strong> in every injection and ablation procedure</span></li>
-        <li><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg><span><strong>Personalized treatment plans</strong> built around your goals and lifestyle</span></li>
+        <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg><span><strong>Minimally invasive techniques</strong> when clinically appropriate</span></li>
+        <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg><span><strong>Comprehensive spine care</strong> — surgical and non-surgical options</span></li>
+        <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg><span><strong>Image-guided precision</strong> for selected procedures</span></li>
+        <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg><span><strong>Personalized treatment plans</strong> built around your goals and lifestyle</span></li>
       </ul>
     </div>
   </div>
@@ -310,7 +82,7 @@ footer{background:var(--navy);color:#93a9c0;padding:72px 0 0;font-size:.92rem}
   <div class="container about-grid">
     <div class="about-visual reveal">
       <div class="frame">
-        <svg viewBox="0 0 200 260" fill="none">
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 200 260" fill="none">
           <ellipse cx="100" cy="240" rx="70" ry="10" fill="#0b2545" opacity=".07"/>
           <path d="M100 20c-8 0-14 6-14 13.5 0 5 2.6 9.3 6.5 11.6-1.8 14-1.8 36.8 0 50.8v68c-3.9 2.3-6.5 6.6-6.5 11.6 0 7.5 6 13.5 14 13.5s14-6 14-13.5c0-5-2.6-9.3-6.5-11.6v-68c1.8-14 1.8-36.8 0-50.8 3.9-2.3 6.5-6.6 6.5-11.6C114 26 108 20 100 20z" fill="#0b2545"/>
           <g stroke="#1668b0" stroke-width="7" stroke-linecap="round">
@@ -331,19 +103,19 @@ footer{background:var(--navy);color:#93a9c0;padding:72px 0 0;font-size:.92rem}
     <div class="reveal">
       <div class="eyebrow">About Our Practice</div>
       <h2 class="section-title">Dedicated to Restoring Movement, Relieving Pain, and Rebuilding Lives</h2>
-      <p>American Orthopedics S.C. is a physician-led orthopedic practice specializing in disorders of the spine, joints, and musculoskeletal system. We believe exceptional outcomes come from pairing surgical expertise with conservative, evidence-based care — exhausting non-operative options first and operating only when it's truly the right answer for you.</p>
+      <p>American Orthopedics S.C. is a physician-led orthopedic practice specializing in disorders of the spine, joints, and musculoskeletal system. We believe exceptional outcomes come from pairing surgical expertise with conservative, evidence-based care — considering non-operative options and surgery when appropriate for your individual condition.</p>
       <div class="about-points">
         <div class="about-point">
-          <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2L4 5v6c0 5.5 3.8 10.7 8 12 4.2-1.3 8-6.5 8-12V5l-8-3zm-1.5 14.5L7 13l1.4-1.4 2.1 2.1 5.1-5.1L17 10l-6.5 6.5z"/></svg></div>
+          <div class="ic"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 2L4 5v6c0 5.5 3.8 10.7 8 12 4.2-1.3 8-6.5 8-12V5l-8-3zm-1.5 14.5L7 13l1.4-1.4 2.1 2.1 5.1-5.1L17 10l-6.5 6.5z"/></svg></div>
           <div><h4>Conservative-First Approach</h4><p>Surgery is one tool among many. We build stepwise plans that start with the least invasive effective option.</p></div>
         </div>
         <div class="about-point">
-          <div class="ic"><svg viewBox="0 0 24 24"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-6 14h-2v-4H7v-2h4V7h2v4h4v2h-4v4z"/></svg></div>
+          <div class="ic"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-6 14h-2v-4H7v-2h4V7h2v4h4v2h-4v4z"/></svg></div>
           <div><h4>Advanced Diagnostics</h4><p>Precise diagnosis using modern imaging and diagnostic injections, so treatment targets the true pain generator.</p></div>
         </div>
         <div class="about-point">
-          <div class="ic"><svg viewBox="0 0 24 24"><path d="M16.5 3A5.5 5.5 0 0 0 12 5.3 5.5 5.5 0 0 0 7.5 3 5.5 5.5 0 0 0 2 8.5c0 5.4 8.4 11.3 9.6 12.1l.4.3.4-.3C13.6 19.8 22 13.9 22 8.5A5.5 5.5 0 0 0 16.5 3z"/></svg></div>
-          <div><h4>Continuity of Care</h4><p>The physician who evaluates you manages your care from first visit through full recovery.</p></div>
+          <div class="ic"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M16.5 3A5.5 5.5 0 0 0 12 5.3 5.5 5.5 0 0 0 7.5 3 5.5 5.5 0 0 0 2 8.5c0 5.4 8.4 11.3 9.6 12.1l.4.3.4-.3C13.6 19.8 22 13.9 22 8.5A5.5 5.5 0 0 0 16.5 3z"/></svg></div>
+          <div><h4>Continuity of Care</h4><p>Our team coordinates your evaluation, treatment planning, and follow-up care.</p></div>
         </div>
       </div>
       <a href="#doctors" class="btn btn-outline">Meet Our Physicians</a>
@@ -358,28 +130,28 @@ footer{background:var(--navy);color:#93a9c0;padding:72px 0 0;font-size:.92rem}
       <div>
         <div class="eyebrow">Our Services</div>
         <h2 class="section-title">Comprehensive Spine &amp; Orthopedic Treatment</h2>
-        <p class="section-sub">From advanced surgical procedures to targeted, image-guided pain management — every option, under one roof.</p>
+        <p class="section-sub">Explore our surgical and non-surgical services. A physician can advise which options may be appropriate for your condition.</p>
       </div>
       <a href="#contact" class="btn btn-primary">Schedule a Consultation</a>
     </div>
     <div class="svc-grid">
       <div class="svc-card reveal">
-        <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M12 2c-1.7 0-3 1.3-3 3 0 1.1.6 2.1 1.5 2.6-.3 2.7-.3 6.1 0 8.8-.9.5-1.5 1.5-1.5 2.6 0 1.7 1.3 3 3 3s3-1.3 3-3c0-1.1-.6-2.1-1.5-2.6.3-2.7.3-6.1 0-8.8.9-.5 1.5-1.5 1.5-2.6 0-1.7-1.3-3-3-3zM7 8.5c1.5.8 8.5.8 10 0M7 12c1.5.8 8.5.8 10 0M7 15.5c1.5-.8 8.5-.8 10 0" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></div>
+        <div class="svc-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 2c-1.7 0-3 1.3-3 3 0 1.1.6 2.1 1.5 2.6-.3 2.7-.3 6.1 0 8.8-.9.5-1.5 1.5-1.5 2.6 0 1.7 1.3 3 3 3s3-1.3 3-3c0-1.1-.6-2.1-1.5-2.6.3-2.7.3-6.1 0-8.8.9-.5 1.5-1.5 1.5-2.6 0-1.7-1.3-3-3-3zM7 8.5c1.5.8 8.5.8 10 0M7 12c1.5.8 8.5.8 10 0M7 15.5c1.5-.8 8.5-.8 10 0" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></div>
         <h3>Discectomy &amp; Spine Surgery</h3>
-        <p>Surgical relief for herniated discs compressing spinal nerves. Our minimally invasive and microdiscectomy techniques remove damaged disc material through small incisions — relieving leg and arm pain while preserving healthy tissue, often on an outpatient basis.</p>
-        <a class="tag" href="#contact">Learn More<svg viewBox="0 0 24 24"><path d="M8.6 16.6L13.2 12 8.6 7.4 10 6l6 6-6 6z"/></svg></a>
+        <p>Consultations for herniated discs and other spinal conditions. The physician will review imaging, symptoms, and non-surgical options before discussing whether a procedure is appropriate.</p>
+        <a class="tag" href="#contact">Discuss this service<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M8.6 16.6L13.2 12 8.6 7.4 10 6l6 6-6 6z"/></svg></a>
       </div>
       <div class="svc-card reveal">
-        <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M20.7 6.6l-3.3-3.3c-.4-.4-1-.4-1.4 0l-1.6 1.6 4.7 4.7 1.6-1.6c.4-.4.4-1 0-1.4zM3 17.7V21h3.3l9.6-9.6-4.7-4.7L3 16.3v1.4zM19 15c0 3.3-2.7 6-6 6h-1v-2h1c2.2 0 4-1.8 4-4h2z"/></svg></div>
+        <div class="svc-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M20.7 6.6l-3.3-3.3c-.4-.4-1-.4-1.4 0l-1.6 1.6 4.7 4.7 1.6-1.6c.4-.4.4-1 0-1.4zM3 17.7V21h3.3l9.6-9.6-4.7-4.7L3 16.3v1.4zM19 15c0 3.3-2.7 6-6 6h-1v-2h1c2.2 0 4-1.8 4-4h2z"/></svg></div>
         <h3>Facet Joint Injections</h3>
-        <p>Targeted relief for arthritis-related neck and back pain. Using fluoroscopic (X-ray) guidance, we deliver anti-inflammatory medication directly into the facet joints — both confirming the pain source and providing lasting relief so you can return to activity and therapy.</p>
-        <a class="tag" href="#contact">Learn More<svg viewBox="0 0 24 24"><path d="M8.6 16.6L13.2 12 8.6 7.4 10 6l6 6-6 6z"/></svg></a>
+        <p>Image-guided facet joint procedures may be considered as part of an individualized evaluation and pain management plan.</p>
+        <a class="tag" href="#contact">Discuss this service<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M8.6 16.6L13.2 12 8.6 7.4 10 6l6 6-6 6z"/></svg></a>
       </div>
       <div class="svc-card reveal">
-        <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 2.4 1.2 4.5 3 5.7V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.3c1.8-1.2 3-3.3 3-5.7a7 7 0 0 0-7-7zM9 20h6v1a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-1z"/></svg></div>
+        <div class="svc-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 2.4 1.2 4.5 3 5.7V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.3c1.8-1.2 3-3.3 3-5.7a7 7 0 0 0-7-7zM9 20h6v1a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-1z"/></svg></div>
         <h3>Radiofrequency Ablation (RFA)</h3>
-        <p>Long-lasting pain relief without surgery. RFA uses controlled thermal energy to quiet the small nerves that transmit facet joint pain — typically providing 6 to 24 months of relief after a successful diagnostic block, with a same-day, needle-only procedure.</p>
-        <a class="tag" href="#contact">Learn More<svg viewBox="0 0 24 24"><path d="M8.6 16.6L13.2 12 8.6 7.4 10 6l6 6-6 6z"/></svg></a>
+        <p>An interventional option for selected patients with spine-related pain. Your clinician can explain the evaluation process, potential benefits, risks, and alternatives.</p>
+        <a class="tag" href="#contact">Discuss this service<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M8.6 16.6L13.2 12 8.6 7.4 10 6l6 6-6 6z"/></svg></a>
       </div>
       <div class="svc-card svc-wide reveal">
         <div>
@@ -397,17 +169,17 @@ footer{background:var(--navy);color:#93a9c0;padding:72px 0 0;font-size:.92rem}
   <div class="container">
     <div class="reveal">
       <div class="eyebrow">Conditions We Treat</div>
-      <h2 class="section-title">Relief for a Full Range of Spine &amp; Joint Conditions</h2>
+      <h2 class="section-title">Evaluation for Spine &amp; Joint Conditions</h2>
     </div>
     <div class="cond-grid reveal">
-      <div class="cond"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg>Herniated &amp; Bulging Discs</div>
-      <div class="cond"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg>Sciatica &amp; Radiculopathy</div>
-      <div class="cond"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg>Facet Joint Arthritis</div>
-      <div class="cond"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg>Chronic Neck &amp; Back Pain</div>
-      <div class="cond"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg>Spinal Stenosis</div>
-      <div class="cond"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg>Degenerative Disc Disease</div>
-      <div class="cond"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg>Sports &amp; Work Injuries</div>
-      <div class="cond"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg>Joint Pain &amp; Osteoarthritis</div>
+      <div class="cond"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg>Herniated &amp; Bulging Discs</div>
+      <div class="cond"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg>Sciatica &amp; Radiculopathy</div>
+      <div class="cond"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg>Facet Joint Arthritis</div>
+      <div class="cond"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg>Chronic Neck &amp; Back Pain</div>
+      <div class="cond"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg>Spinal Stenosis</div>
+      <div class="cond"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg>Degenerative Disc Disease</div>
+      <div class="cond"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg>Sports &amp; Work Injuries</div>
+      <div class="cond"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.4-1.4z"/></svg>Joint Pain &amp; Osteoarthritis</div>
     </div>
   </div>
 </section>
@@ -418,7 +190,7 @@ footer{background:var(--navy);color:#93a9c0;padding:72px 0 0;font-size:.92rem}
     <div class="reveal" style="text-align:center;max-width:680px;margin:0 auto">
       <div class="eyebrow" style="justify-content:center">Our Physicians</div>
       <h2 class="section-title">Meet the Team Behind Your Recovery</h2>
-      <p class="section-sub" style="margin:0 auto">Board-certified, fellowship-trained specialists committed to precise diagnosis, honest guidance, and exceptional outcomes.</p>
+      <p class="section-sub" style="margin:0 auto">Meet the physicians listed by our practice. Contact our appointment team for provider availability and scheduling.</p>
     </div>
     <div class="doc-grid">
       <div class="doc-card reveal">
@@ -426,7 +198,7 @@ footer{background:var(--navy);color:#93a9c0;padding:72px 0 0;font-size:.92rem}
         <div class="doc-body">
           <h3>Evin Koleni, M.D.</h3>
           <div class="role">Orthopedics · Interventional Pain</div>
-          <p>Dr. Koleni focuses on image-guided interventional procedures for spine-related pain, including facet joint injections and radiofrequency ablation. He is dedicated to helping patients find lasting relief while avoiding or delaying surgery whenever possible.</p>
+          <p>Dr. Koleni focuses on image-guided interventional procedures for spine-related pain, including facet joint injections and radiofrequency ablation. He discusses treatment options based on each patient’s evaluation.</p>
           <div class="doc-tags"><span>Facet Injections</span><span>RFA</span><span>Pain Management</span></div>
         </div>
       </div>
@@ -454,112 +226,69 @@ footer{background:var(--navy);color:#93a9c0;padding:72px 0 0;font-size:.92rem}
     <div class="steps">
       <div class="step reveal"><h4>Comprehensive Evaluation</h4><p>A thorough exam and review of your history, imaging, and prior treatments to pinpoint the source of your pain.</p></div>
       <div class="step reveal"><h4>Personalized Plan</h4><p>An honest discussion of every option — conservative, interventional, and surgical — with a plan built around your goals.</p></div>
-      <div class="step reveal"><h4>Expert Treatment</h4><p>Precise, image-guided procedures or minimally invasive surgery performed by the physician who knows your case.</p></div>
+      <div class="step reveal"><h4>Expert Treatment</h4><p>Treatment recommendations based on your evaluation, diagnosis and personal care plan.</p></div>
       <div class="step reveal"><h4>Recovery &amp; Follow-Up</h4><p>Structured follow-up care and rehabilitation guidance to protect your results and keep you moving.</p></div>
     </div>
   </div>
 </section>
 
-<!-- Testimonials -->
-<section class="testimonials">
-  <div class="container">
-    <div class="reveal">
-      <div class="eyebrow">Patient Stories</div>
-      <h2 class="section-title">Trusted by Our Patients</h2>
-    </div>
-    <div class="quote-grid">
-      <div class="quote reveal">
-        <div class="stars">★★★★★</div>
-        <p>"After two years of sciatica, my discectomy gave me my life back. I was walking comfortably within days. The whole team explained everything at every step."</p>
-        <div class="who">— R.M., Discectomy Patient</div>
-      </div>
-      <div class="quote reveal">
-        <div class="stars">★★★★★</div>
-        <p>"The radiofrequency ablation was quick, and the relief has lasted over a year. I only wish I'd come in sooner instead of living on pain medication."</p>
-        <div class="who">— J.T., RFA Patient</div>
-      </div>
-      <div class="quote reveal">
-        <div class="stars">★★★★★</div>
-        <p>"They never rushed me toward surgery. We tried injections first, and that turned out to be all I needed. That honesty is why I recommend them to everyone."</p>
-        <div class="who">— L.S., Facet Injection Patient</div>
-      </div>
-    </div>
+<!-- Office locations -->
+<section class="locations" id="locations">
+ <div class="container">
+  <div class="eyebrow">Our locations</div><h2 class="section-title">Two offices in the Chicago area</h2>
+  <p class="section-sub">Choose the office that is most convenient for you. Call the shared appointment line to confirm your visit location and availability.</p>
+  <div class="location-grid"><article class="location-card"><h3>Des Plaines office</h3><address>2700 S River Road, Suite 206<br>Des Plaines, IL 60018</address><div class="location-actions"><a class="btn btn-primary" href="/des-plaines/">Office details</a><a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=2700%20S%20River%20Road%2C%20Suite%20206%2C%20Des%20Plaines%2C%20IL%2060018">Get directions</a></div></article>
+<article class="location-card"><h3>Cicero office</h3><address>5636 W Cermak Road<br>Cicero, IL 60804</address><div class="location-actions"><a class="btn btn-primary" href="/cicero/">Office details</a><a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=5636%20W%20Cermak%20Road%2C%20Cicero%2C%20IL%2060804">Get directions</a></div></article></div>
+ </div>
+</section>
+<section class="faq" id="faq">
+ <div class="container"><h2 class="section-title">Planning your visit</h2>
+  <div class="faq-list">
+   <details><summary>How do I schedule an appointment?</summary><p>Call <a href="tel:+17735996800">(773) 599-6800</a> to speak with our appointment team. Tell them whether you prefer Des Plaines or Cicero.</p></details>
+   <details><summary>What should I bring?</summary><p>Bring a photo ID, insurance information if applicable, and any relevant records or imaging requested by our office. Call ahead if you have questions.</p></details>
+   <details><summary>Can I ask about insurance, referrals or billing?</summary><p>Yes. Please contact the appointment team to confirm coverage requirements, referral requirements and payment information before your visit.</p></details>
+   <details><summary>Can I send medical records through this website?</summary><p>No. This public website does not accept medical records or online appointment forms. Call the office to obtain instructions for sharing records securely.</p></details>
   </div>
+ </div>
 </section>
 
-<!-- Contact -->
+<!-- Call to schedule -->
 <section class="contact" id="contact">
-  <div class="container">
-    <div class="reveal">
-      <div class="eyebrow">Contact Us</div>
-      <h2 class="section-title">Request an Appointment</h2>
-      <p class="section-sub">Take the first step toward lasting relief. Send a request below — our team will respond within one business day.</p>
-    </div>
-    <div class="contact-grid">
-      <div class="info-card reveal">
-        <div class="info-row">
-          <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></div>
-          <div><h4>Des Plaines Office</h4><p>2700 S River Rd, Suite 206<small>Des Plaines, IL 60018</small></p></div>
-        </div>
-        <div class="info-row">
-          <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></div>
-          <div><h4>Cicero Office</h4><p>5636 W Cermak Rd<small>Cicero, IL 60804</small></p></div>
-        </div>
-        <div class="info-row">
-          <div class="ic"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></div>
-          <div><h4>Appointments</h4><p>Use the request form<small>Our team will follow up to confirm your visit</small></p></div>
-        </div>
-      </div>
-      <form class="appt reveal" onsubmit="event.preventDefault();this.innerHTML='<div style=\'text-align:center;padding:60px 20px\'><div style=\'font-size:3rem;margin-bottom:12px\'>✓</div><h3 style=\'font-family:Lora,serif;color:#0b2545;margin-bottom:8px\'>Request Received</h3><p style=\'color:#5b6b7b\'>Thank you! Our team will contact you within one business day to confirm your appointment.</p></div>'">
-        <h3>Book Your Visit</h3>
-        <div class="fh">Fill out the form below and we'll be in touch shortly.</div>
-        <div class="frow">
-          <div class="fgroup"><label for="fn">First Name</label><input id="fn" type="text" required placeholder="John"></div>
-          <div class="fgroup"><label for="ln">Last Name</label><input id="ln" type="text" required placeholder="Smith"></div>
-        </div>
-        <div class="frow">
-          <div class="fgroup"><label for="ph">Phone</label><input id="ph" type="tel" required placeholder="(555) 555-5555"></div>
-          <div class="fgroup"><label for="em">Email</label><input id="em" type="email" placeholder="you@email.com"></div>
-        </div>
-        <div class="frow">
-          <div class="fgroup"><label for="dr">Preferred Physician</label>
-            <select id="dr">
-              <option>No preference</option>
-              <option>Dr. Evin Koleni</option>
-              <option>Dr. Amit Mehta</option>
-            </select>
-          </div>
-          <div class="fgroup"><label for="svc">Reason for Visit</label>
-            <select id="svc">
-              <option>New patient evaluation</option>
-              <option>Back / neck pain</option>
-              <option>Discectomy / spine surgery consult</option>
-              <option>Facet joint injections</option>
-              <option>Radiofrequency ablation (RFA)</option>
-              <option>Follow-up visit</option>
-              <option>Other</option>
-            </select>
-          </div>
-        </div>
-        <div class="fgroup"><label for="msg">Tell Us About Your Condition (Optional)</label><textarea id="msg" placeholder="Briefly describe your symptoms, how long you've had them, and any prior treatment..."></textarea></div>
-        <button type="submit" class="btn btn-primary">Submit Appointment Request</button>
-        <div class="form-note">This form is not for medical emergencies. If you are experiencing an emergency, call 911. Please do not include sensitive medical details.</div>
-      </form>
-    </div>
+ <div class="container">
+  <div class="eyebrow">Contact us</div>
+  <h2 class="section-title">Schedule an appointment</h2>
+  <p class="section-sub">Speak directly with our appointment team about your preferred office, provider availability, and next steps.</p>
+  <div class="contact-grid">
+   <div class="info-card">
+    <div class="info-row"><div><h4>Des Plaines office</h4><p>2700 S River Road, Suite 206<small>Des Plaines, IL 60018</small></p><a href="/des-plaines/">Office details and directions</a></div></div>
+    <div class="info-row"><div><h4>Cicero office</h4><p>5636 W Cermak Road<small>Cicero, IL 60804</small></p><a href="/cicero/">Office details and directions</a></div></div>
+   </div>
+   <aside class="appointment-card" aria-labelledby="appt-heading">
+    <h3 id="appt-heading">Call our appointment team</h3><p>For new and existing patients at both locations.</p>
+    <a href="tel:+17735996800" class="btn">Call (773) 599-6800</a>
+    <p><small>Appointments are confirmed directly by our staff. This website does not book or send appointment requests.</small></p>
+    <p><small>If you are experiencing a medical emergency, call 911.</small></p>
+   </aside>
   </div>
+ </div>
 </section>
-
+<section class="website-info" id="website-info" aria-labelledby="website-info-title">
+ <div class="container"><h2 id="website-info-title">Website information &amp; patient privacy</h2>
+ <p>This informational website does not accept online appointment submissions, medical records, or other patient information. External directions links open a third-party map service. Website hosting providers may process technical access information.</p>
+ <p>For the practice’s Notice of Privacy Practices, accessibility assistance or secure communication instructions, please call <a href="tel:+17735996800">(773) 599-6800</a>.</p></div>
+</section>
 <!-- CTA band -->
 <div class="cta-band">
   <div class="container">
     <div>
-      <h2>Don't Let Pain Decide What You Can Do.</h2>
-      <p>Take the first step toward lasting relief today.</p>
+      <h2>Talk with our appointment team.</h2>
+      <p>Des Plaines and Cicero, Illinois.</p>
     </div>
-    <a href="#contact" class="btn">Request an Appointment</a>
+    <a href="tel:+17735996800" class="btn">Call (773) 599-6800</a>
   </div>
 </div>
 
+</main>
 <!-- Footer -->
 <footer>
   <div class="container">
@@ -595,28 +324,37 @@ footer{background:var(--navy);color:#93a9c0;padding:72px 0 0;font-size:.92rem}
       <div>
         <h4>Locations</h4>
         <ul>
-          <li>2700 S River Rd, Suite 206<br>Des Plaines, IL 60018</li>
-          <li>5636 W Cermak Rd<br>Cicero, IL 60804</li>
-          <li><a href="#contact">Request an Appointment →</a></li>
+          <li><a href="/des-plaines/">2700 S River Road, Suite 206<br>Des Plaines, IL 60018</a></li>
+          <li><a href="/cicero/">5636 W Cermak Road<br>Cicero, IL 60804</a></li>
+          <li><a href="tel:+17735996800">(773) 599-6800</a></li>
         </ul>
       </div>
     </div>
     <div class="foot-bottom">
       <span>© 2026 American Orthopedics S.C. All rights reserved.</span>
-      <span><a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Notice of Privacy Practices (HIPAA)</a> &nbsp;·&nbsp; <a href="#">Accessibility</a></span>
+      <span><a href="#website-info">Website information, privacy &amp; accessibility</a></span>
     </div>
   </div>
 </footer>
 
+<a class="mobile-call" href="tel:+17735996800">Call for an appointment · (773) 599-6800</a>
 <script>
-// Mobile menu
-const hb=document.getElementById('hamburger'),nl=document.getElementById('navLinks');
-hb.addEventListener('click',()=>nl.classList.toggle('open'));
-nl.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nl.classList.remove('open')));
-
-// Scroll reveal
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+(function(){
+  var hb=document.getElementById('hamburger'), nav=document.getElementById('navLinks');
+  if(!hb || !nav)return;
+  document.body.classList.add('js-nav');
+  function setOpen(open, refocus){
+    nav.classList.toggle('open',open);
+    hb.setAttribute('aria-expanded',String(open));
+    hb.setAttribute('aria-label',open?'Close menu':'Open menu');
+    if(refocus)hb.focus();
+  }
+  hb.addEventListener('click',function(){setOpen(hb.getAttribute('aria-expanded')!=='true',false)});
+  nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setOpen(false,false)})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape' && hb.getAttribute('aria-expanded')==='true')setOpen(false,true)});
+  document.addEventListener('click',function(e){if(!nav.contains(e.target)&&!hb.contains(e.target))setOpen(false,false)});
+  window.addEventListener('resize',function(){if(window.innerWidth>1050)setOpen(false,false)});
+})();
 </script>
 </body>
 </html>
